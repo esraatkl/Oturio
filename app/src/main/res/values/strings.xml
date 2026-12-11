@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oturma Yeri</string>
+    <string name="loading">Kamera açılıyor…</string>
+    <string name="stop">⏹ Durdur</string>
+    <string name="start">▶ Başlat</string>
+    <string name="paused">Durduruldu. Devam etmek için Başlat\'a dokunun.</string>
+    <string name="photo_test">🖼 Fotoğrafla test</string>
+    <string name="back_to_camera">📷 Kameraya dön</string>
+    <string name="analyzing">Fotoğraf inceleniyor…</string>
+    <string name="photo_desc">İncelenen fotoğraf</string>
+    <string name="voice_on">Ses açık</string>
+    <string name="tts_missing">Türkçe ses paketi bulunamadı. Ayarlar &gt; Erişilebilirlik &gt; Metin okuma çıkışı bölümünden Türkçe sesi yükleyin.</string>
+    <string name="no_camera_permission">Kamera izni verilmedi. Uygulama ayarlarından kamera iznini açın.</string>
+    <string name="camera_error">Kamera açılamadı.</string>
+    <string name="photo_error">Fotoğraf incelenemedi.</string>
+    <string name="model_error">Model yüklenemedi: %1$s</string>
+</resources>
